@@ -18,7 +18,7 @@ The plot takes part in a science fiction future (year 2090) where planet Earth i
 
 **Iván Papiol**
 * Management
-* Github: IVREI0T
+* Github: [Iván's Github](https://github.com/IVREI0T)
 
 **Sergi Parra**
 * Code
