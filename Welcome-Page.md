@@ -18,19 +18,19 @@ The plot takes part in a science fiction future (year 2090) where planet Earth i
 
 **Iván Papiol**
 * Management
-* Github: [Iván's Github](https://github.com/IVREI0T)
+* Github: [IVREI0T](https://github.com/IVREI0T)
 
 **Sergi Parra**
 * Code
-* Github: Sergi PR
+* Github: [t3m1X](https://github.com/t3m1X)
 
 **Óscar Larios**
 * Art/Design
-* Github: Megaoski
+* Github: [Megaoski](https://github.com/Megaoski)
 
 **Francesc Ripoll**
 * QA
-* Github: Francesc Ripoll
+* Github: [FrancescRipoll](https://github.com/FrancescRipoll)
 
 ##Table of Contents
 * General Analysis
