@@ -16,18 +16,18 @@ The plot takes part in a science fiction future (year 2090) where planet Earth i
 
 ##Members
 
-Iván Papiol
+**Iván Papiol**
 * Management
 * Github: IVREI0T
 
-Sergi Parra
+**Sergi Parra**
 * Code
 * Github: Sergi PR
 
-Óscar Larios
+**Óscar Larios**
 * Art/Design
 * Github: Megaoski
 
-Francesc Ripoll
+**Francesc Ripoll**
 * QA
 * Github: Francesc Ripoll
