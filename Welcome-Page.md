@@ -24,7 +24,7 @@ The plot takes part in a science fiction future (year 2090) where planet Earth i
 * Code
 * Github: [t3m1X](https://github.com/t3m1X)
 
-**Óscar Larios**
+**Oscar Larios**
 * Art/Design
 * Github: [Megaoski](https://github.com/Megaoski)
 
