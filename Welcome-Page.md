@@ -13,3 +13,21 @@ Raiden is an arcade vertical scrolling shot'em up released by Seibu Kaihatsu in 
 The plot takes part in a science fiction future (year 2090) where planet Earth is attacked by aliens called Crannassians. In order to fight them, humans created the Raiden Supersonic Attack Fighter.
 
 ![Imgur](http://i.imgur.com/3OAKuod.png)
+
+##Members
+
+Iván Papiol
+* Management
+* Github: IVREI0T
+
+Sergi Parra
+* Code
+* Github: Sergi PR
+
+Óscar Larios
+* Art/Design
+* Github: Megaoski
+
+Francesc Ripoll
+* QA
+* Github: Francesc Ripoll
