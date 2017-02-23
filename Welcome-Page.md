@@ -1,3 +1,3 @@
-Welcome to the Project-I-Ninja-Dolphin wiki!
+#Ninja Dolphins' Project: RAIDEN
 
 ![Test](http://www.texturemonkey.com/HCG/blog/raiden_(12).png)
