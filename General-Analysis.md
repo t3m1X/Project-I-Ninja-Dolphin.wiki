@@ -10,7 +10,7 @@ Other famous shoot'em up game is **Spacewar!** developed in 1962 and is known as
 
 _Space Invaders Gameplay Screenshot_
 
-#Types of Shoot'em up Games
+##Types of Shoot'em up Games
 
 - **Fixed Shooters:** The user movement is limited to just one axis. Example: [Space Invaders (1978)](https://www.youtube.com/watch?v=DceRPzvqthc).
 
