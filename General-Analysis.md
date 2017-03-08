@@ -6,6 +6,8 @@ Learning how the different enemies attack and react to that is essential to be s
 
 Other famous shoot'em up game is **Spacewar!** developed in 1962 and is known as one of the first computer games. Nevertheless, **Space Invaders** is credited to be the first of the genre.
 
+[Imgur](http://i.imgur.com/niOzCz3.png)
+
 #Types of Shoot'em up Games
 
 - **Fixed Shooters:** The user movement is limited to just one axis. Example: Space Invaders.
@@ -22,4 +24,4 @@ Other famous shoot'em up game is **Spacewar!** developed in 1962 and is known as
 
 - **Run and Gun:** The main character moves on foot like Commando.
 
-- **Arena based shooters:** All the action takes place in the same screen. Example: 
+- **Arena based shooters:** All the action takes place in the same screen. Example: Robotron:2084.
