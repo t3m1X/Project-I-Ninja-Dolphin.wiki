@@ -12,7 +12,7 @@ _Space Invaders Gameplay Screenshot_
 
 #Types of Shoot'em up Games
 
-- **Fixed Shooters:** The user movement is limited to just one axis. Example: Space Invaders.
+- **Fixed Shooters:** The user movement is limited to just one axis. Example: [Space Invaders (1978)](https://www.youtube.com/watch?v=DceRPzvqthc).
 
 - **Rail Shooters:** The game follows a specific route while the player needs to move and dodge. Example: Captain Skyhawk.
 
