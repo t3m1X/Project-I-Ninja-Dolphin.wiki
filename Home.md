@@ -2,11 +2,8 @@
 
 (Insert team logo here)
 
-##Game Title
-![Imgur](http://i.imgur.com/mSHGZE9.png)
-Raiden
-
 ##Game Description
+![Imgur](http://i.imgur.com/mSHGZE9.png)
 
 Raiden is an arcade vertical scrolling shot'em up released by Seibu Kaihatsu in September 1990. It contains 8 stages with different weapons, enemies and a final boss fight at the end of each stage. Once the final boss is defeated, the player can move on to the next level. There is no way to finish the game so when you complete all of the 8 levels it starts again from level 1 with increased difficulty.
 
