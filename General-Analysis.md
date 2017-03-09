@@ -1,6 +1,7 @@
-##Genre
+Genre
+----
 
-As you may have read in the Home Page, Raiden is a vertical scrolling shoot'em up game where the player is alone and has to kill or destroy enemies while dodging their attacks and collecting different kind of objects in order to get the higher score possible.
+Raiden is a vertical scrolling _shoot'em up_ game where the player is alone and has to kill or destroy enemies while dodging their attacks and collecting different kind of objects in order to get the higher score possible.
 
 Learning how the different enemies attack and react to that is essential to be successful in this kind of games so repeating each stage over and over is the only way to advance through the levels.
 
@@ -10,7 +11,7 @@ Other famous shoot'em up game is **Spacewar!** developed in 1962 and is known as
 
 _Space Invaders Gameplay Screenshot_
 
-##Types of Shoot'em up Games
+### Types of Shoot'em up Games
 
 - **Fixed Shooters:** The user movement is limited to just one axis. Example: [Space Invaders (1978)](https://www.youtube.com/watch?v=DceRPzvqthc).
 
@@ -27,3 +28,11 @@ _Space Invaders Gameplay Screenshot_
 - **Run and Gun:** The main character moves on foot like [Commando (1985)](https://www.youtube.com/watch?v=1qctKI_t5eY).
 
 - **Arena based shooters:** All the action takes place in the same screen. Example: [Robotron: 2084](https://www.youtube.com/watch?v=aOVA2Axxfdk).
+
+Technical Profile
+----
+Hardware used (spu, memory), original resolution, fps, etc.
+
+History of the game
+----
+Original creators, versions, date of release, hardware, etc.
