@@ -55,4 +55,4 @@ Technical Profile
 
 History of the game
 ----
-Original creators, versions, date of release, hardware, etc.
+**Raiden** was first released in 1990 by Seibu Kaihatsu and was only available for arcade machines in Japan but later it was distributed to other countries thanks to another arcade games company called Fabtek.
