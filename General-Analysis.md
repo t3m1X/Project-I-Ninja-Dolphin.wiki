@@ -31,19 +31,28 @@ _Space Invaders Gameplay Screenshot_
 
 Technical Profile
 ----
-Hardware used (spu, memory), original resolution, fps, etc.
 **Main CPU:** (2x) V30 (@ 10 Mhz).
-**Sound CPU:** Zilog Z80 (@ 3.579545 Mhz)
+
+**Sound CPU:** Zilog Z80 (@ 3.579545 Mhz).
+
 **Sound Chips:** YM3812 (@ 3.579545 Mhz), OKI6295 (@ 8 Khz)
 
+
 **Screen orientation:** Vertical
+
 **Video resolution:** 224 x 256 pixels
+
 **Screen refresh:** 60.00 Hz
+
 **Palette colors:** 2048
 
+
 **Players:** 2
+
 **Control:** 8-way joystick
+
 **Buttons:** 2
+
 History of the game
 ----
 Original creators, versions, date of release, hardware, etc.
