@@ -1,6 +1,6 @@
 #Ninja Dolphins' Project: RAIDEN
 
-![Imgur](http://i.imgur.com/zXksf87.png)
+![Imgur](http://i.imgur.com/RD54xHT.png)
 
 ##Game Description
 ![Imgur](http://i.imgur.com/mSHGZE9.png)
