@@ -59,5 +59,8 @@ History of the game
 
 Following its success, **Raiden II** was released in 1993 and only one year later, **Raiden DX** came out. 
 
-![Imgur](http://i.imgur.com/ztoJF2Q.png)
-![Imgur](http://i.imgur.com/LC2Zbex.jpg)
+![Imgur](http://i.imgur.com/wz1etNY.png)
+
+No more games were released but 11 years later, Taito and MOSS revived the saga publishing** Raiden III** (2005) for the Play Station 2, **Raiden IV** (2007) for the XBox 360 and **Raiden V** (2016) for the XBOX One.
+
+
