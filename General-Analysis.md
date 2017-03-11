@@ -55,4 +55,9 @@ Technical Profile
 
 History of the game
 ----
-**Raiden** was first released in 1990 by Seibu Kaihatsu and was only available for arcade machines in Japan but later it was distributed to other countries thanks to another arcade games company called Fabtek.
+**Raiden** was first released in 1990 by Seibu Kaihatsu and was only available for arcade machines in Japan but later it was distributed to other countries thanks to a distributor company called Fabtek. The success was notable, so much that it was at the top 10 in the charts for 26 weeks.
+
+Following its success, **Raiden II** was released in 1993 and only one year later, **Raiden DX** came out. 
+
+![Imgur](http://i.imgur.com/ztoJF2Q.png)
+![Imgur](http://i.imgur.com/LC2Zbex.jpg)
