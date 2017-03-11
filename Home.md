@@ -31,8 +31,8 @@ The plot takes part in a science fiction future (year 2090) where planet Earth i
 * Github: [FrancescRipoll](https://github.com/FrancescRipoll)
 
 ##Table of Contents
-* General Analysis
-* Design
-* UI
-* Audio
-* Art
+* [Home](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki)
+* [Design](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Design)
+* [User Interface](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/User-Interface)
+* [Audio](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Audio)
+* [Art](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Art)
