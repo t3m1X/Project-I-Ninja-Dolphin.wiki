@@ -57,10 +57,10 @@ History of the game
 ----
 **Raiden** was first released in 1990 by Seibu Kaihatsu and was only available for arcade machines in Japan but later it was distributed to other countries thanks to a distributor company called Fabtek. The success was notable, so much that it was at the top 10 in the charts for 26 weeks.
 
-Following its success, **Raiden II** was released in 1993 and only one year later, **Raiden DX** came out. 
+Following its success, [Raiden II](https://www.youtube.com/watch?v=cKkJ83R0NXI) was released in 1993 and only one year later, [Raiden DX](https://www.youtube.com/watch?v=fg4rreb0TJU) came out. 
 
 ![Imgur](http://i.imgur.com/wz1etNY.png)
 
-No more games were released but 11 years later, Taito and MOSS revived the saga publishing** Raiden III** (2005) for the Play Station 2, **Raiden IV** (2007) for the XBox 360 and **Raiden V** (2016) for the XBOX One.
+No more games were released but 11 years later, Taito and MOSS revived the saga publishing [Raiden III (2005)](https://www.youtube.com/watch?v=-a5qFH-cnMk) for the Play Station 2, [Raiden IV (2007)](https://www.youtube.com/watch?v=bpq2eDaiKkI) for the XBox 360 and [Raiden V (2016)](https://www.youtube.com/watch?v=yzL-WSNoUG0) for the XBOX One.
 
 ![Imgur](http://i.imgur.com/KkuvUBs.png)
