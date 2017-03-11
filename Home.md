@@ -1,6 +1,6 @@
 #Ninja Dolphins' Project: RAIDEN
 
-(Insert team logo here)
+![Imgur](http://i.imgur.com/zXksf87.png)
 
 ##Game Description
 ![Imgur](http://i.imgur.com/mSHGZE9.png)
