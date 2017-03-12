@@ -47,6 +47,10 @@ Level Analysis
 
 ![Imgur](http://i.imgur.com/2UETFYb.png)
 
+##Bosses
+
+
+
 Gameplay
 ----------
 
