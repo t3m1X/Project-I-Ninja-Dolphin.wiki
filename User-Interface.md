@@ -29,6 +29,14 @@ This screen appears and does its animation each time a screen changes from one t
 
 ## Gameplay screen
 
+![](http://i.imgur.com/hURprDI.png)
+
+The gameplay screen is divided in 3 parts:
+
+* The left part is reserved for information about the first player. On the top, There's how many points the player 1 has got and how many lives they still have. On the bottom, there's how many bombs they have left.
+* The middle part contains information on the highest points scored during a play session.
+* The right part contains the same information as the left, but for the player 2.
+
 ### During gameplay
 ### Final level screen
 
