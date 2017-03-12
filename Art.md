@@ -46,18 +46,23 @@ During the second level , the aliens seem to enter a more populated area. We see
 
 In the third level we are moving flying above what it seems the ocean or a sea, and the number of enemy ships and the percieved strenght of the ships increases.
 
+![](http://i.imgur.com/GZgHbX6.jpg)
 
 The fourth level seems to be based on a jungle bioma. We see a lot of green areas and we can cross what it seems to be a big river. We pass through some aztec ruins, maybe that could be something that the aliens are looking for in the Earth.
 
+![](http://i.imgur.com/ttwd0zg.jpg)
 
-Fifth level
+The fifth level seems to be based on a place far from civilization, with roads and train tracks.
+At the end of this tileset we find the Aliens base.
 
+![](http://i.imgur.com/itSQBxh.jpg)
 
-The sixth level starts as the first one. We launch from what it seems to be an air base in oder for us to get to the space. It's an important level because it seems that we arrive to an alien planet , and that means that now we are on the offensive, not in the defensive, we already have expelledall the Earth invaders. At the end of the level we confront the sixth level boss, who seems to have some aztec style relation.
+The sixth level starts just as the first one, but in space. We launch from what it seems to be a human air base in order for us to get to space. It's an important level because it seems that we arrive to an alien planet , and that means that now we are on the offensive, not in the defensive, we already have expelled all the Earth invaders. At the end of the level we confront the sixth level boss, who seems to have some aztec style relation.
 
+![](http://i.imgur.com/LYpoVLl.jpg)
 
-In the seventh level we arrive to what it seems to be some alien facilities which is in the inner space, because we don't see any kind of planet or asteroid.
+At the seventh level we arrive to what it seems to be some alien facilities.
 
+![](http://i.imgur.com/XF1I8cl.jpg)
 
 The eighth level is the last one of the game. During this stage we arrive to a planet which seems to be the alien operation base. We see some high-technology facilities.
-Analysis of each level art and it’s tileset ready to be used as a png.
