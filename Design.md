@@ -10,12 +10,41 @@ Level Analysis
 ----------
 
 *All the names of the enemies are invented by us, we couldn't find the real ones.
+*We only include new enemies found in that level in each chart
 
 ##Enemies
 
 ###Level 1:
 
 ![Imgur](http://i.imgur.com/lCRp8CR.png)
+
+###Level 2:
+
+![Imgur](http://i.imgur.com/T5ZZUeg.png)
+
+###Level 3:
+
+![Imgur](http://i.imgur.com/kQ3jHRM.png)
+
+###Level 4:
+
+![Imgur](http://i.imgur.com/i8vs0oG.png)
+
+###Level 5:
+
+![Imgur](http://i.imgur.com/kydx80z.png)
+
+###Level 6:
+
+![Imgur](http://i.imgur.com/wvpP1Yi.png)
+
+###Level 7:
+
+![Imgur](http://i.imgur.com/th1Qo8J.png)
+
+###Level 8:
+
+![Imgur](http://i.imgur.com/2UETFYb.png)
 
 Gameplay
 ----------
