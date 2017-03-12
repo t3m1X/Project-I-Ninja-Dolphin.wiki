@@ -1,11 +1,11 @@
 Genre
 ----
 
-Raiden is a vertical scrolling _shoot'em up_ game where the player is alone and has to kill or destroy enemies while dodging their attacks and collecting different kind of objects in order to get the higher score possible.
+Raiden is a vertical scrolling _shoot'em up_ game where the player is alone -or with a second player- in the task of killing or destroying enemies while dodging their attacks and collecting different kind of objects in order to get the higher score possible.
 
-Learning how the different enemies attack and react to that is essential to be successful in this kind of games so repeating each stage over and over is the only way to advance through the levels.
+Learning how the different enemies attack and react is essential to be successful in this kind of games; then repeating each stage over and over is the only way to advance through the levels -and the scores-.
 
-Other famous shoot'em up game is **Spacewar!** developed in 1962 and is known as one of the first computer games. Nevertheless, **Space Invaders** is credited to be the first of the genre.
+Another famous _shoot'em up_ game is **Spacewar!** developed in 1962 and known as one of the first computer games, even though **Space Invaders** is credited to be the first of the genre.
 
 ![Imgur](http://i.imgur.com/niOzCz3.png)
 
@@ -55,12 +55,12 @@ Technical Profile
 
 History of the game
 ----
-**Raiden** was first released in 1990 by Seibu Kaihatsu and was only available for arcade machines in Japan but later it was distributed to other countries thanks to a distributor company called Fabtek. The success was notable, so much that it was at the top 10 in the charts for 26 weeks.
+**Raiden**, first released in 1990 by Seibu Kaihatsu was only available for arcade machines in Japan but was later ported to other countries thanks to the distribution company Fabtek. Raiden's success was notable, so much indeed that it was at the top 10 of the charts during 26 weeks.
 
-Following its success, [Raiden II](https://www.youtube.com/watch?v=cKkJ83R0NXI) was released in 1993 and only one year later, [Raiden DX](https://www.youtube.com/watch?v=fg4rreb0TJU) came out. 
+Riding on its predecessor's  success, [Raiden II](https://www.youtube.com/watch?v=cKkJ83R0NXI) was released in 1993 and shortly thereafter, only one year later, [Raiden DX](https://www.youtube.com/watch?v=fg4rreb0TJU) would see the light. 
 
 ![Imgur](http://i.imgur.com/wz1etNY.png)
 
-No more games were released but 11 years later, Taito and MOSS revived the saga publishing [Raiden III (2005)](https://www.youtube.com/watch?v=-a5qFH-cnMk) for the Play Station 2, [Raiden IV (2007)](https://www.youtube.com/watch?v=bpq2eDaiKkI) for the XBox 360 and [Raiden V (2016)](https://www.youtube.com/watch?v=yzL-WSNoUG0) for the XBOX One.
+For the following 10 years the franchise did not see a successor until Taito and MOSS revived the saga publishing [Raiden III](https://www.youtube.com/watch?v=-a5qFH-cnMk) in 2005 for the PlayStation 2, followed two years later by [Raiden IV](https://www.youtube.com/watch?v=bpq2eDaiKkI) in 2007 for the XBOX 360 and [Raiden V](https://www.youtube.com/watch?v=yzL-WSNoUG0) only one year ago, 2016, for the XBOX One.
 
 ![Imgur](http://i.imgur.com/KkuvUBs.png)
