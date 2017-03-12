@@ -1,4 +1,3 @@
-# User Interface
 
 **[The sprites needed for the UI can be found in our repository here](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/sprites/Spritesheets/UI)**
 
