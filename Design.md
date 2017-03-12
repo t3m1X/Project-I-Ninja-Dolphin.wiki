@@ -1,6 +1,10 @@
 Narrative Structure
 ----------
-Draw the plotline using a graph to show how major story events are connected to each other.
+
+
+The plot of Raiden it's quite simple. We are in the year 2090, the Cranassian aliens have invaded the Earth with their superior technology and you are the last hope for humanity. Thankfully, you count with a modified alien ship to fight against the Cranassians, the Raiden Supersonic Attack Fighter. 
+In some levels during the game we can find some aztec ruins that later we can also see in the style of a boss, thing that could mean a connection between the Earth invasion and the Cranassians.
+
 
 Level Analysis
 ----------
