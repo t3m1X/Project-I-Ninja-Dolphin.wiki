@@ -12,6 +12,45 @@ Difficulty, items / powerups, enemies / bosses. Physical layout.
 
 Gameplay
 ----------
+
+## Mechanics:
+
+## Items:
+
+### Weapons:
+
+
+|Name    | Projectile | Damage* | Obtained    |
+|--------|------------|---------|-------------|
+|Cannon**| Spread     |   x1    | Red Beacon  |
+|Laser   | Straight   |   x2    | Blue Beacon |
+|Bomb    | AoE        |   -     |    "B"      |
+
+- The damage is based on the main weapon.
+- The cannon is your main weapon. When you obtain the red beacon is not like you are taking a new weapon, you are upgrading the cannon. The first time you get it it shots 2 bullets, and keeps adding sets of 2 bullets each time you pick up a red beacon. The laser works the same way, but with the blue beacon.
+
+### Sub Weapons:
+
+Sub weapons are weapons that not replace the Weapon you are using at the moment (Cannon or Laser). 
+
+|Name            | Description| Obtained| 
+|----------------|------------|---------|
+|Nuclear missiles| When you shoot with the main weapon, 2 missiles are launched straight. You can fire up to 6 before recharging (1,5 seg).    |   "M" beacon   | 
+|Homing missiles          | When you shoot, 2 missiles are launched and follow random enemies.   |   "H" beacon    |
+
+
+### Other items:
+
+
+|Name    | Description| 
+|--------|------------|
+|1-UP    | Extra life |   
+|"P" beacon   | Maximize the full power of the user’s current weapon to full power.*  | 
+| Medal   | +300 score       |  
+| Miclus   | Dragon mascot, +3.000 score      |  
+| Fairy  | +10.000 score       |  
+
+
 Describe the mechanics of how the player actually plays the game. What rules does the game implement? What objects need to be defined, what events need to be raised, and what actions are fired for each event? It may be useful to break the objects down into subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller objects etc.
 
 ### Controls
