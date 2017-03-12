@@ -49,6 +49,8 @@ Level Analysis
 
 ##Bosses
 
+All bosses names are copyed from the [Raiden Wiki](http://raidenbase.wikia.com/wiki/Raiden).
+
 ###Level 1: Desert Spider
 They are two big tanks armed with four cannons each. First of all you will face the brown one before being able to see the second one which is green. During all the fight, some mini tanks will help them from the sides.
 
