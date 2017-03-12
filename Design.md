@@ -10,7 +10,8 @@ Level Analysis
 ----------
 
 *All the names of the enemies are invented by us, we couldn't find the real ones.
-*We only include new enemies found in that level in each chart
+
+*We only include new enemies found in that level in each chart.
 
 ##Enemies
 
