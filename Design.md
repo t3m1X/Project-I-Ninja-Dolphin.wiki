@@ -9,6 +9,8 @@ In some levels during the game we can find some aztec ruins that later we can al
 Level Analysis
 ----------
 
+[Here are the spritesheets of the enemies, ready to use](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/sprites/Spritesheets/Enemies)
+
 *All the names of the enemies are invented by us, we couldn't find the real ones.
 
 *We only include new enemies found in that level in each chart.
@@ -48,6 +50,8 @@ Level Analysis
 ![Imgur](http://i.imgur.com/2UETFYb.png)
 
 ##Bosses
+
+[Here are the spritesheets of the Bosses, ready to use](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/sprites/Spritesheets/Bosses)
 
 All bosses names are copyed from the [Raiden Wiki](http://raidenbase.wikia.com/wiki/Raiden).
 
