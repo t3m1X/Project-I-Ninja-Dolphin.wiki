@@ -11,7 +11,18 @@ Sprites
 
 Spritesheets as png with transparency that you are going to use in the game for each different element.
 
-To get the sprites we used the emulator MAME. We entered the ROM and extracted the tilesets, but because they were disordered we had to modify them with Adobe Photoshop.
+To get the sprites we used the emulator MAME. Pressing F4 while playing the emulation of the game, you get access to the original tilesets of the game. In order to rearrange those tiles for us to use them in our game, we used Adobe Photoshop
+
+[Here's a link to our repository where you can find all the spritehseets classified and ready to be used](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/sprites/Spritesheets)
+
+If there's more than one spritesheet in each section, they will be merged into one only spritesheet when we have to use them for the game. For now, we need them better organized.
+They're named like this: `Spritesheet_nameoftheelement`
+
+Here's an example of how the spritesheets are organized inside a folder:
+
+![](http://i.imgur.com/bRCHqcU.jpg)
+
+
 
 Level Art
 ----
