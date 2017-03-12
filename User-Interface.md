@@ -38,4 +38,7 @@ After defeating each level's boss, you get a screen that contains information on
 
 ### Game over screen 
 
+![](http://i.imgur.com/9FywoOf.png)
+
+The game over screen does not contain any extra information. It appears if you die and no credits are input. This screen serves as a followup for the second Hall of Aces screen.
 
