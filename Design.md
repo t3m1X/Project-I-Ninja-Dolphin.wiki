@@ -49,7 +49,45 @@ Level Analysis
 
 ##Bosses
 
+###Level 1: Desert Spider
+They are two big tanks armed with four cannons each. First of all you will face the brown one before being able to see the second one which is green. During all the fight, some mini tanks will help them from the sides.
 
+![Imgur](http://i.imgur.com/XOchtMQ.png)
+
+###Level 2: Flying Fox
+The Flying Fox is an airship. The boss fight can be divided in 3 phases: Firstly you must defeat some drones that are defending the true boss. Secondly, the boss appears and more drones spawn and fly towards the player. Finally, the Flying Fox starts using its weapons.
+
+![Imgur](http://i.imgur.com/yF3ZGpf.png)
+
+###Level 3: Phalanx MK-III
+It is a giant ship equipped with 8 guns, in order to defeat it you must destroy the 8 cannons before the core gets exposed. Like the first two bosses, it is also helped by many boats battleships during the fight.
+
+![Imgur](http://i.imgur.com/RbZ0FMT.png)
+
+###Level 4: Gijido
+The fourth boss is a large barricade with two mobile turrets which can also be destroyed.
+
+![Imgur](http://i.imgur.com/l9pEwRH.png)
+
+###Level 5: Land Crown
+At first this boss is pretty easy because only shoots straight forward and has only 2 guns but when it opens the wings and one of them is destroyed the boss enters an enrage mode with multiplied firepower.
+
+![Imgur](http://i.imgur.com/R6Paicu.png)
+
+###Level 6: Guardian
+This boss consists of two tanks with the appearance of a stone statues with two heads. Both of them can shoot so you must destroy all of them in order to defeat the boss.
+
+![Imgur](http://i.imgur.com/GseUSYn.png)
+
+###Level 7: Antonov Ma-27
+The fight starts when the boss is still in the Crannassians Space Station. When it starts to fly, two turrets start shooting while it is aided by little drones.
+
+![Imgur](http://i.imgur.com/UXlgDpI.png)
+
+##Level 8: Doreineji Core
+Besided being the last boss, the fight is not the hardest one because it only fires many random bullet and there are some spaces in the screen where the player cannot be hit. The boss is attached to a red crystal that, if destroyed, thw whole Crannasians base will be destroyed too.
+
+![Imgur](http://i.imgur.com/QEQvujL.png)
 
 Gameplay
 ----------
