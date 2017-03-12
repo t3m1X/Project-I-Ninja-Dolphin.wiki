@@ -14,7 +14,7 @@
 * [User Interface](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/User-Interface)
 * [Audio](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Audio)
  * [Music](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Audio#music)
- * [FX](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Audio#fx)
+ * [Sound Effects](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Audio#sfx-sound-effects)
  * [File List](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Audio#file-list)
 * [Art](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Art)
  * [Mood Analysis](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Art#mood-analysis)
