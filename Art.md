@@ -32,13 +32,19 @@ Here's an example of how the spritesheets are organized inside a folder:
 Level Art
 ----
 
-The first level has a rural background. We can see a lot of green coloured tiles that simulate grass, and we can appeciate some alien ships on the ground that give us a litlle bit of content in order to understand the plot of the game
+[All the tilesets of each individual level can be found organized here](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/sprites/Spritesheets/Level_Backgrounds)
 
+![](http://i.imgur.com/njScyxE.jpg)
 
-During the second level we can see that now we are in a more populated zone, we see some buildings, houses, docks, but most of them seem deserted or destroyed by the aliens
+The first level has a rural background. Green is the predominant color of this level tileset, and the sight of some alien ships gives the first and only context needed on the little plot of the game. It simulates the arrival of the aliens.
 
+![](http://i.imgur.com/GlcldUR.jpg)
 
-In the third level we are moving flying above what it seems the ocean or a sea, and we find a lot of enemy ships.
+During the second level , the aliens seem to enter a more populated area. We see some buildings, houses, docks, but most of them seem deserted or destroyed by the aliens. 
+
+![](http://i.imgur.com/ythja12.jpg)
+
+In the third level we are moving flying above what it seems the ocean or a sea, and the number of enemy ships and the percieved strenght of the ships increases.
 
 
 The fourth level seems to be based on a jungle bioma. We see a lot of green areas and we can cross what it seems to be a big river. We pass through some aztec ruins, maybe that could be something that the aliens are looking for in the Earth.
