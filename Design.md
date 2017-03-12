@@ -50,4 +50,4 @@ Describe the mechanics of how the player actually plays the game. What rules doe
 
  Controls
 ----------
-Describe the user controls and how these relate to user actions (keyboard/mouse/gamepad)
+Raiden has simple yet effective controls, originally, the arcade machine counted with a joystick for each player to move their ship as well as a button that made the ship shoot.
