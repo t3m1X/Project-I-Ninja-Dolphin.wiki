@@ -7,6 +7,12 @@
 
 The attract player screens consist on 2 different screens. The first one features the game's logo and the art of the different background levels, and after a few seconds it changes to a 2 players gameplay video that features the name of the company at the bottom.
 
+## Insert credits screen
+
+![](http://imgur.com/lV8MhdM)
+
+This screen appears whenever credit input is recieved and somebody is not already playing. It shows a smaller game's logo, how many players can be added to the game and how many points they get for entering, and how many credits are in.
+
 ## High score screen
 
 ![](http://i.imgur.com/ILTMYJ1.png)![](http://i.imgur.com/bE5IEL4.png)
@@ -29,4 +35,7 @@ This screen appears and does its animation each time a screen changes from one t
 ![](http://i.imgur.com/teqVDPy.png)
 
 After defeating each level's boss, you get a screen that contains information on how you did during the level. It tells the player how many bombs they threw and how many points they got by picking up bonuses, as well as giving them bonus points.
+
+### Game over screen 
+
 
