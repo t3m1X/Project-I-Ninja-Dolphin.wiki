@@ -1,8 +1,13 @@
 Mood Analysis
 ----
+![](https://i.ytimg.com/vi/YDuxZiSj9d0/maxresdefault.jpg)
+_Raiden franchise cover art and gameplay_
 
-Raiden is a sci-fi mood based game. The main story is about humanity last hope against the enemy forces, the aliens, who are invading the planet Earth. We weren't able of finding the concept art of this game.
-This plot can be a little difusse at the early levels, but it gets clearer when the art style becomes more spatial.
+Raiden is a sci-fi game, and its mood revolves around it. The main story is about humanity last hope against the enemy forces (the aliens) who are invading the planet Earth. We weren't able of finding the concept art of this game.
+
+The art of the game is detailed and the alien ships all have elements that suggest that they're alien ships (For example, most of them have eyes!), while still being obvious that they're ships.
+The levels do not have as much thought and detail put into it, since they don't affect gameplay. They just focus on showing recognizeable zones of the planet earth and space environments.
+The gameplay is thought to be always showing tons of explosions, lasers and fire flooding the screen. This contributes to the feeling that the game is hardcore, along with the lots of detail put in each element of the game, and this hardcore feel is what was used to attract players.
 
 
  
