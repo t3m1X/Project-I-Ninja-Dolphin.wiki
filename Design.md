@@ -12,11 +12,6 @@ Difficulty, items / powerups, enemies / bosses. Physical layout.
 
 Gameplay
 ----------
-
-## Mechanics:
-
-## Items:
-
 ### Weapons:
 
 
