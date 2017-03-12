@@ -49,6 +49,12 @@ Level Analysis
 
 Gameplay
 ----------
+
+Raiden has some simple mechanics as a 90's arcade game. It's a scrolling shooter in which you can shoot lasers,bombs and move through the screen.
+If you use the bomb, almost every enemy in the screen will be damaged, and all the proyectiles that were fired will be destroyed.
+The game doesn't necessary force the player towards the shooting actions only, in some cases moving and avoiding the enemy fire will be better. There's a huge variety of enemies, but in some cases they are just re-colored copies in different levels. At the end of each level it is necessary to defeat a boss in order to play the next stage. When the game is finished it shows the scores and then it starts again. 
+Raiden can be played as 1 player or as 2 in which case the second player will use a re-color of the ship.
+
 ### Weapons:
 
 
@@ -82,8 +88,6 @@ Sub weapons are weapons that not replace the Weapon you are using at the moment 
 | Miclus   | Dragon mascot, +3.000 score      |  
 | Fairy  | +10.000 score       |  
 
-
-Describe the mechanics of how the player actually plays the game. What rules does the game implement? What objects need to be defined, what events need to be raised, and what actions are fired for each event? It may be useful to break the objects down into subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller objects etc.
 
  Controls
 ----------
