@@ -8,13 +8,15 @@ In some levels during the game we can find some aztec ruins that later we can al
 
 Level Analysis
 ----------
-Difficulty, items / powerups, enemies / bosses. Physical layout.
+
+*All the names of the enemies are invented by us, we couldn't find the real ones.
+
 ##Enemies
 
 *All the names of the enemies are invented by us, we couldn't find the real ones.
 
 ###Level 1:
-![](http://imgur.com/a/f1rDy)
+![](http://imgur.com/KwVdG2m)
 
 Gameplay
 ----------
