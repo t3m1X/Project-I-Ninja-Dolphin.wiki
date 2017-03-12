@@ -10,6 +10,7 @@ The attract player screens consist on 2 different screens. The first one feature
 ## Insert credits screen
 
 ![](http://i.imgur.com/lV8MhdM.png)
+
 This screen appears whenever credit input is recieved and somebody is not already playing. It shows a smaller game's logo, how many players can be added to the game and how many points they get for entering, and how many credits are in.
 
 ## High score screen
