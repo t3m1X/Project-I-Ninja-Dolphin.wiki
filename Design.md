@@ -84,7 +84,7 @@ The fight starts when the boss is still in the Crannassians Space Station. When 
 
 ![Imgur](http://i.imgur.com/UXlgDpI.png)
 
-##Level 8: Doreineji Core
+###Level 8: Doreineji Core
 Besided being the last boss, the fight is not the hardest one because it only fires many random bullet and there are some spaces in the screen where the player cannot be hit. The boss is attached to a red crystal that, if destroyed, thw whole Crannasians base will be destroyed too.
 
 ![Imgur](http://i.imgur.com/QEQvujL.png)
