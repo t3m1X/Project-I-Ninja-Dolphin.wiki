@@ -10,7 +10,7 @@
  * [Narrative Structure](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Design#narrative-structure)
  * [Level Analysis](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Design#level-analysis)
  * [Gameplay](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Design#gameplay)
-     * [Controls](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Design#controls)
+     * [Controls](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Design#-controls)
 * [User Interface](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/User-Interface)
 * [Audio](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Audio)
  * [Music](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Audio#music)
