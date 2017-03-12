@@ -58,4 +58,6 @@ Describe the mechanics of how the player actually plays the game. What rules doe
 
  Controls
 ----------
-Raiden has simple yet effective controls, originally, the arcade machine counted with a joystick for each player to move their ship as well as a button that made the ship shoot.
+Raiden has simple yet effective controls, originally, the arcade machine counted with an 8-way joystick for each player to move their ship in any direction as well as two buttons next to it, the rightmost one to drop bombs and the left one to shoot the ship's main weapon; along with those, at the center of the machine each player had a start button, that started their player once they had inserted the credit.
+
+![Raiden's Controls](http://i.imgur.com/8K5ePdE.jpg)
