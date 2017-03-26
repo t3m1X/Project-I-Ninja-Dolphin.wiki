@@ -16,7 +16,7 @@ Sprites
 
 To get the sprites our team used the emulator MAME. Pressing F4 while playing the emulation of the game allows access to the original tilesets of the game. In order to rearrange those tiles for us to use them in our game, our team used Adobe Photoshop.
 
-[Here's a link to our repository where you can find all the spritehseets classified and ready to be used](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/sprites/Spritesheets)
+[Here's a link to our repository where you can find all the spritehseets classified and ready to be used]https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/0.1/Game/spritesheets)
 
 If more than one spritesheet is found in each section, these are to be merged into only one spritesheet when our team has to use them for the game, for now it is a simple way to have them organized.
 These follow the following name pattern: `Spritesheet_nameoftheelement`
@@ -30,7 +30,7 @@ Here is an example of how the spritesheets are organized inside a folder:
 Level Art
 ----
 
-[All the tilesets of each individual level can be found organized here](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/sprites/Spritesheets/Level_Backgrounds)
+[All the tilesets of each individual level can be found organized here](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/0.1/Game/spritesheets/level_backgrounds)
 
 ![](http://i.imgur.com/njScyxE.jpg)
 
