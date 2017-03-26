@@ -38,5 +38,5 @@ File List
 ----
 All the music _.ogg_ files can be downloaded from our GitHub repository [here](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/develop/data/music) and all of the _.wav_ sfx files can also be found in our repository [over here](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/develop/data/sfx).
 
-* [Download the _.ogg_ music files](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/develop/data/music).
-* [Download the _.wav_ sfx files](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/develop/data/sfx).
+* [Download the _.ogg_ music files](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/0.1/Game/music).
+* [Download the _.wav_ sfx files](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/0.1/Game/sfx).
