@@ -15,82 +15,82 @@ Level Analysis
 
 *We only include new enemies found in that level in each chart.
 
-##Enemies
+## Enemies
 
-###Level 1:
+### Level 1:
 
 ![Imgur](http://i.imgur.com/lCRp8CR.png)
 
-###Level 2:
+### Level 2:
 
 ![Imgur](http://i.imgur.com/T5ZZUeg.png)
 
-###Level 3:
+### Level 3:
 
 ![Imgur](http://i.imgur.com/kQ3jHRM.png)
 
-###Level 4:
+### Level 4:
 
 ![Imgur](http://i.imgur.com/i8vs0oG.png)
 
-###Level 5:
+### Level 5:
 
 ![Imgur](http://i.imgur.com/kydx80z.png)
 
-###Level 6:
+### Level 6:
 
 ![Imgur](http://i.imgur.com/wvpP1Yi.png)
 
-###Level 7:
+### Level 7:
 
 ![Imgur](http://i.imgur.com/th1Qo8J.png)
 
-###Level 8:
+### Level 8:
 
 ![Imgur](http://i.imgur.com/2UETFYb.png)
 
-##Bosses
+## Bosses
 
 [Here are the spritesheets of the Bosses, ready to use](https://github.com/t3m1X/Project-I-Ninja-Dolphin/tree/sprites/Spritesheets/Bosses)
 
 All of the bosses names are taken from the [Raiden Wiki](http://raidenbase.wikia.com/wiki/Raiden).
 
-###Level 1: Desert Spider
+### Level 1: Desert Spider
 This boss consists of two big tanks armed with four cannons each. First of all the player will face the brown one before being able to see the second one, which is green. During all the fight, some mini tanks may help them from the sides.
 
 ![Imgur](http://i.imgur.com/XOchtMQ.png)
 
-###Level 2: Flying Fox
+### Level 2: Flying Fox
 The Flying Fox is an airship. The boss fight can be divided in 3 phases: Firstly some drones that are defending the true boss must be defeated. Then the boss appears and more drones spawn and fly towards the player. Finally, the Flying Fox starts using its weapons.
 
 ![Imgur](http://i.imgur.com/yF3ZGpf.png)
 
-###Level 3: Phalanx MK-III
+### Level 3: Phalanx MK-III
 This boss is a giant ship equipped with 8 guns, in order to defeat it the 8 cannons must be destroyed before the core gets exposed. Like the first two bosses, it may also be helped by many boats battleships during the fight.
 
 ![Imgur](http://i.imgur.com/RbZ0FMT.png)
 
-###Level 4: Gijido
+### Level 4: Gijido
 The fourth boss is a large barricade with two mobile turrets which can also be destroyed.
 
 ![Imgur](http://i.imgur.com/l9pEwRH.png)
 
-###Level 5: Land Crown
+### Level 5: Land Crown
 At first this boss is pretty easy because it only shoots straight forward and has only two guns but once it opens its wings and one of them gets destroyed the boss enters an enrage mode with multiplied firepower.
 
 ![Imgur](http://i.imgur.com/R6Paicu.png)
 
-###Level 6: Guardian
+### Level 6: Guardian
 This boss consists of two tanks with the appearance of a stone statue with two heads. Both of them can shoot, so both must be destroyed in order to defeat the boss.
 
 ![Imgur](http://i.imgur.com/GseUSYn.png)
 
-###Level 7: Antonov Ma-27
+### Level 7: Antonov Ma-27
 The fight starts when the boss is still in the Crannassians' Space Station. When it starts to fly, two turrets start shooting while it is aided by little drones.
 
 ![Imgur](http://i.imgur.com/UXlgDpI.png)
 
-###Level 8: Doreineji Core
+### Level 8: Doreineji Core
 Besides being the last boss, the fight is not the hardest one because this boss only fires many random bullets and there are some spaces in the screen where the player cannot be hit. The boss is attached to a red crystal that, if destroyed, causes the whole Crannasians' base to be destroyed too.
 
 ![Imgur](http://i.imgur.com/QEQvujL.png)
