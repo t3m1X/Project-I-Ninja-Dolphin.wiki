@@ -1,8 +1,8 @@
-#Ninja Dolphins' Project: RAIDEN
+# Ninja Dolphins' Project: RAIDEN
 
 ![Imgur](http://i.imgur.com/RD54xHT.png)
 
-##Game Description
+## Game Description
 
 ![Imgur](http://i.imgur.com/j7zSjYd.png)
 
@@ -12,7 +12,7 @@ The plot takes part in a science fiction future (year 2090) where planet Earth i
 
 ![Imgur](http://i.imgur.com/3OAKuod.png)
 
-##Members
+## Members
 
 **Iván Papiol**
 * Management
@@ -30,7 +30,7 @@ The plot takes part in a science fiction future (year 2090) where planet Earth i
 * QA
 * Github: [FrancescRipoll](https://github.com/FrancescRipoll)
 
-##Table of Contents
+## Table of Contents
 * [Home](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki)
 * [Design](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/Design)
 * [User Interface](https://github.com/t3m1X/Project-I-Ninja-Dolphin/wiki/User-Interface)
